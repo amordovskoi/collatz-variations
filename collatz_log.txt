@@ -1,0 +1,768 @@
+=== 2026-11-29 11:46:58 offset 1032 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 1032..+1024  threads=8
+numbers covered: 4.3980e+12   explicit checks: 18971447312 (0.43136%)   skipped by mod-3^J: 16369743856
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.885  max jumps 40   time 200.30s   10.6 ns/check   2.196e+10 numbers/s
+projection for [2^71, 2^72): 1.019e+19 checks x 84.5 ns/check/thread = 27260 thread-years
+this machine, wall clock: 3408 years  (2.196e+10 numbers/s)
+=== 2026-11-29 11:50:18 offset 2056 ===
+=== 2026-11-29 12:04:33 offset 2056 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 2056..+1024  threads=8
+records so far: glide 991 (n=2361183247113778147419)  peak 115 bits (n=2361183247238890266847)
+numbers covered: 4.3980e+12   explicit checks: 18971449685 (0.43136%)   skipped by mod-3^J: 16369741483
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 37   time 187.41s   9.9 ns/check   2.347e+10 numbers/s
+records: glide 991 steps (n=2361183247113778147419)   peak 24107714298495817439935493755257280 (115 bits, n=2361183247238890266847)   exact re-runs 279
+projection for [2^71, 2^72): 1.019e+19 checks x 79.0 ns/check/thread = 25507 thread-years
+this machine, wall clock: 3188 years  (2.347e+10 numbers/s)
+=== 2026-11-29 12:07:41 offset 3080 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 3080..+1024  threads=8
+records so far: glide 991 (n=2361183247113778147419)  peak 115 bits (n=2361183247238890266847)
+RECORD peak  27177870467485542748553636335863856 (115 bits, 11510275789902.22x n^1)  n=2361183256037031190527  (glide 683 steps)
+numbers covered: 4.3980e+12   explicit checks: 18971448634 (0.43136%)   skipped by mod-3^J: 16369742534
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 36   time 187.45s   9.9 ns/check   2.346e+10 numbers/s
+records: glide 991 steps (n=2361183247113778147419)   peak 27177870467485542748553636335863856 (115 bits, n=2361183256037031190527)   exact re-runs 268
+projection for [2^71, 2^72): 1.019e+19 checks x 79.0 ns/check/thread = 25511 thread-years
+this machine, wall clock: 3189 years  (2.346e+10 numbers/s)
+=== 2026-11-29 12:10:49 offset 4104 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 4104..+1024  threads=8
+records so far: glide 991 (n=2361183247113778147419)  peak 115 bits (n=2361183256037031190527)
+RECORD glide 1068 steps  n=2361183259429030056775  (peak 61388682702337409575027300, 86 bits)
+numbers covered: 4.3980e+12   explicit checks: 18971451604 (0.43136%)   skipped by mod-3^J: 16369739564
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 39   time 188.75s   9.9 ns/check   2.330e+10 numbers/s
+records: glide 1068 steps (n=2361183259429030056775)   peak 27177870467485542748553636335863856 (115 bits, n=2361183256037031190527)   exact re-runs 81
+projection for [2^71, 2^72): 1.019e+19 checks x 79.6 ns/check/thread = 25688 thread-years
+this machine, wall clock: 3211 years  (2.330e+10 numbers/s)
+=== 2026-11-29 12:13:58 offset 5128 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 5128..+1024  threads=8
+records so far: glide 1068 (n=2361183259429030056775)  peak 115 bits (n=2361183256037031190527)
+RECORD glide 1086 steps  n=2361183263642943009019  (peak 1325771614445128774183944888280, 101 bits)
+numbers covered: 4.3980e+12   explicit checks: 18971448412 (0.43136%)   skipped by mod-3^J: 16369742756
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 40   time 194.05s   10.2 ns/check   2.266e+10 numbers/s
+records: glide 1086 steps (n=2361183263642943009019)   peak 27177870467485542748553636335863856 (115 bits, n=2361183256037031190527)   exact re-runs 60
+projection for [2^71, 2^72): 1.019e+19 checks x 81.8 ns/check/thread = 26411 thread-years
+this machine, wall clock: 3301 years  (2.266e+10 numbers/s)
+=== 2026-11-29 12:17:12 offset 6152 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 6152..+1024  threads=8
+records so far: glide 1086 (n=2361183263642943009019)  peak 115 bits (n=2361183256037031190527)
+RECORD peak  81363536575200320280711741868826680 (116 bits, 34458797661116.69x n^1)  n=2361183270970912041471  (glide 600 steps)
+numbers covered: 4.3980e+12   explicit checks: 18971447721 (0.43136%)   skipped by mod-3^J: 16369743447
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 37   time 191.29s   10.1 ns/check   2.299e+10 numbers/s
+records: glide 1086 steps (n=2361183263642943009019)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 74
+projection for [2^71, 2^72): 1.019e+19 checks x 80.7 ns/check/thread = 26034 thread-years
+this machine, wall clock: 3254 years  (2.299e+10 numbers/s)
+=== 2026-11-29 12:20:24 offset 7176 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 7176..+1024  threads=8
+records so far: glide 1086 (n=2361183263642943009019)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971449897 (0.43136%)   skipped by mod-3^J: 16369741271
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 38   time 205.26s   10.8 ns/check   2.143e+10 numbers/s
+records: glide 1086 steps (n=2361183263642943009019)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 47
+projection for [2^71, 2^72): 1.019e+19 checks x 86.6 ns/check/thread = 27936 thread-years
+this machine, wall clock: 3492 years  (2.143e+10 numbers/s)
+=== 2026-11-29 12:23:50 offset 8200 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 8200..+1024  threads=8
+records so far: glide 1086 (n=2361183263642943009019)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971450899 (0.43136%)   skipped by mod-3^J: 16369740269
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 38   time 213.36s   11.2 ns/check   2.061e+10 numbers/s
+records: glide 1086 steps (n=2361183263642943009019)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 41
+projection for [2^71, 2^72): 1.019e+19 checks x 90.0 ns/check/thread = 29039 thread-years
+this machine, wall clock: 3630 years  (2.061e+10 numbers/s)
+=== 2026-11-29 12:27:23 offset 9224 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 9224..+1024  threads=8
+records so far: glide 1086 (n=2361183263642943009019)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971445973 (0.43136%)   skipped by mod-3^J: 16369745195
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 37   time 194.46s   10.3 ns/check   2.262e+10 numbers/s
+records: glide 1086 steps (n=2361183263642943009019)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 41
+projection for [2^71, 2^72): 1.019e+19 checks x 82.0 ns/check/thread = 26466 thread-years
+this machine, wall clock: 3308 years  (2.262e+10 numbers/s)
+=== 2026-11-29 12:30:38 offset 10248 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 10248..+1024  threads=8
+records so far: glide 1086 (n=2361183263642943009019)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971450661 (0.43136%)   skipped by mod-3^J: 16369740507
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 37   time 190.57s   10.0 ns/check   2.308e+10 numbers/s
+records: glide 1086 steps (n=2361183263642943009019)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 35
+projection for [2^71, 2^72): 1.019e+19 checks x 80.4 ns/check/thread = 25937 thread-years
+this machine, wall clock: 3242 years  (2.308e+10 numbers/s)
+=== 2026-11-29 12:33:49 offset 11272 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 11272..+1024  threads=8
+records so far: glide 1086 (n=2361183263642943009019)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971447493 (0.43136%)   skipped by mod-3^J: 16369743675
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 39   time 227.18s   12.0 ns/check   1.936e+10 numbers/s
+records: glide 1086 steps (n=2361183263642943009019)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 42
+projection for [2^71, 2^72): 1.019e+19 checks x 95.8 ns/check/thread = 30920 thread-years
+this machine, wall clock: 3865 years  (1.936e+10 numbers/s)
+=== 2026-11-29 12:37:37 offset 12296 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 12296..+1024  threads=8
+records so far: glide 1086 (n=2361183263642943009019)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971445436 (0.43136%)   skipped by mod-3^J: 16369745732
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 41   time 314.10s   16.6 ns/check   1.400e+10 numbers/s
+records: glide 1086 steps (n=2361183263642943009019)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 45
+projection for [2^71, 2^72): 1.019e+19 checks x 132.5 ns/check/thread = 42749 thread-years
+this machine, wall clock: 5344 years  (1.400e+10 numbers/s)
+=== 2026-11-29 13:51:38 offset 13320 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 13320..+1024  threads=8
+records so far: glide 1086 (n=2361183263642943009019)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971448945 (0.43136%)   skipped by mod-3^J: 16369742223
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 38   time 275.57s   14.5 ns/check   1.596e+10 numbers/s
+records: glide 1086 steps (n=2361183263642943009019)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 33
+projection for [2^71, 2^72): 1.019e+19 checks x 116.2 ns/check/thread = 37505 thread-years
+this machine, wall clock: 4688 years  (1.596e+10 numbers/s)
+=== 2026-11-29 13:56:14 offset 14344 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 14344..+1024  threads=8
+records so far: glide 1086 (n=2361183263642943009019)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971449490 (0.43136%)   skipped by mod-3^J: 16369741678
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 38   time 211.66s   11.2 ns/check   2.078e+10 numbers/s
+records: glide 1086 steps (n=2361183263642943009019)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 47
+projection for [2^71, 2^72): 1.019e+19 checks x 89.3 ns/check/thread = 28807 thread-years
+this machine, wall clock: 3601 years  (2.078e+10 numbers/s)
+=== 2026-11-29 13:59:46 offset 15368 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 15368..+1024  threads=8
+records so far: glide 1086 (n=2361183263642943009019)  peak 116 bits (n=2361183270970912041471)
+RECORD glide 1169 steps  n=2361183307605993216159  (peak 178453481676042938714578003444, 98 bits)
+numbers covered: 4.3980e+12   explicit checks: 18971449302 (0.43136%)   skipped by mod-3^J: 16369741866
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 43   time 174.07s   9.2 ns/check   2.527e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 15
+projection for [2^71, 2^72): 1.019e+19 checks x 73.4 ns/check/thread = 23691 thread-years
+this machine, wall clock: 2961 years  (2.527e+10 numbers/s)
+=== 2026-11-29 14:02:41 offset 16392 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 16392..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971447429 (0.43136%)   skipped by mod-3^J: 16369743739
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 37   time 171.01s   9.0 ns/check   2.572e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 13
+projection for [2^71, 2^72): 1.019e+19 checks x 72.1 ns/check/thread = 23275 thread-years
+this machine, wall clock: 2909 years  (2.572e+10 numbers/s)
+=== 2026-11-29 14:05:32 offset 17416 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 17416..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971449460 (0.43136%)   skipped by mod-3^J: 16369741708
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 39   time 175.31s   9.2 ns/check   2.509e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 16
+projection for [2^71, 2^72): 1.019e+19 checks x 73.9 ns/check/thread = 23860 thread-years
+this machine, wall clock: 2982 years  (2.509e+10 numbers/s)
+=== 2026-11-29 14:08:28 offset 18440 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 18440..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971446802 (0.43136%)   skipped by mod-3^J: 16369744366
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 36   time 179.02s   9.4 ns/check   2.457e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 15
+projection for [2^71, 2^72): 1.019e+19 checks x 75.5 ns/check/thread = 24364 thread-years
+this machine, wall clock: 3045 years  (2.457e+10 numbers/s)
+=== 2026-11-29 14:11:27 offset 19464 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 19464..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971452935 (0.43136%)   skipped by mod-3^J: 16369738233
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 39   time 192.14s   10.1 ns/check   2.289e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 11
+projection for [2^71, 2^72): 1.019e+19 checks x 81.0 ns/check/thread = 26150 thread-years
+this machine, wall clock: 3269 years  (2.289e+10 numbers/s)
+=== 2026-11-29 14:14:40 offset 20488 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 20488..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971448654 (0.43136%)   skipped by mod-3^J: 16369742514
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 40   time 177.96s   9.4 ns/check   2.471e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 18
+projection for [2^71, 2^72): 1.019e+19 checks x 75.0 ns/check/thread = 24220 thread-years
+this machine, wall clock: 3028 years  (2.471e+10 numbers/s)
+=== 2026-11-29 14:17:38 offset 21512 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 21512..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971449353 (0.43136%)   skipped by mod-3^J: 16369741815
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 38   time 184.72s   9.7 ns/check   2.381e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 17
+projection for [2^71, 2^72): 1.019e+19 checks x 77.9 ns/check/thread = 25140 thread-years
+this machine, wall clock: 3143 years  (2.381e+10 numbers/s)
+=== 2026-11-29 14:20:43 offset 22536 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 22536..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971447959 (0.43136%)   skipped by mod-3^J: 16369743209
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 41   time 174.46s   9.2 ns/check   2.521e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 15
+projection for [2^71, 2^72): 1.019e+19 checks x 73.6 ns/check/thread = 23745 thread-years
+this machine, wall clock: 2968 years  (2.521e+10 numbers/s)
+=== 2026-11-29 14:23:38 offset 23560 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 23560..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971450237 (0.43136%)   skipped by mod-3^J: 16369740931
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 39   time 176.29s   9.3 ns/check   2.495e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 29
+projection for [2^71, 2^72): 1.019e+19 checks x 74.3 ns/check/thread = 23993 thread-years
+this machine, wall clock: 2999 years  (2.495e+10 numbers/s)
+=== 2026-11-29 14:26:34 offset 24584 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 24584..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971449407 (0.43136%)   skipped by mod-3^J: 16369741761
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 37   time 182.87s   9.6 ns/check   2.405e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 20
+projection for [2^71, 2^72): 1.019e+19 checks x 77.1 ns/check/thread = 24889 thread-years
+this machine, wall clock: 3111 years  (2.405e+10 numbers/s)
+=== 2026-11-29 14:29:38 offset 25608 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 25608..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971448208 (0.43136%)   skipped by mod-3^J: 16369742960
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 37   time 182.00s   9.6 ns/check   2.417e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 24
+projection for [2^71, 2^72): 1.019e+19 checks x 76.7 ns/check/thread = 24770 thread-years
+this machine, wall clock: 3096 years  (2.417e+10 numbers/s)
+=== 2026-11-29 14:32:40 offset 26632 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 26632..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971447577 (0.43136%)   skipped by mod-3^J: 16369743591
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 39   time 184.28s   9.7 ns/check   2.387e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 19
+projection for [2^71, 2^72): 1.019e+19 checks x 77.7 ns/check/thread = 25080 thread-years
+this machine, wall clock: 3135 years  (2.387e+10 numbers/s)
+=== 2026-11-29 14:35:45 offset 27656 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 27656..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971447158 (0.43136%)   skipped by mod-3^J: 16369744010
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 38   time 186.45s   9.8 ns/check   2.359e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 31
+projection for [2^71, 2^72): 1.019e+19 checks x 78.6 ns/check/thread = 25375 thread-years
+this machine, wall clock: 3172 years  (2.359e+10 numbers/s)
+=== 2026-11-29 14:38:52 offset 28680 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 28680..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971447495 (0.43136%)   skipped by mod-3^J: 16369743673
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 35   time 172.95s   9.1 ns/check   2.543e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 17
+projection for [2^71, 2^72): 1.019e+19 checks x 72.9 ns/check/thread = 23538 thread-years
+this machine, wall clock: 2942 years  (2.543e+10 numbers/s)
+=== 2026-11-29 14:41:45 offset 29704 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 29704..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971449048 (0.43136%)   skipped by mod-3^J: 16369742120
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 38   time 175.00s   9.2 ns/check   2.513e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 21
+projection for [2^71, 2^72): 1.019e+19 checks x 73.8 ns/check/thread = 23818 thread-years
+this machine, wall clock: 2977 years  (2.513e+10 numbers/s)
+=== 2026-11-29 14:44:40 offset 30728 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 30728..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971449145 (0.43136%)   skipped by mod-3^J: 16369742023
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 37   time 178.30s   9.4 ns/check   2.467e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 24
+projection for [2^71, 2^72): 1.019e+19 checks x 75.2 ns/check/thread = 24267 thread-years
+this machine, wall clock: 3033 years  (2.467e+10 numbers/s)
+=== 2026-11-29 14:47:39 offset 31752 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 31752..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971448122 (0.43136%)   skipped by mod-3^J: 16369743046
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 37   time 176.31s   9.3 ns/check   2.494e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 18
+projection for [2^71, 2^72): 1.019e+19 checks x 74.3 ns/check/thread = 23996 thread-years
+this machine, wall clock: 3000 years  (2.494e+10 numbers/s)
+=== 2026-11-29 14:50:36 offset 32776 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 32776..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971450183 (0.43136%)   skipped by mod-3^J: 16369740985
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 42   time 186.97s   9.9 ns/check   2.352e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 16
+projection for [2^71, 2^72): 1.019e+19 checks x 78.8 ns/check/thread = 25447 thread-years
+this machine, wall clock: 3181 years  (2.352e+10 numbers/s)
+=== 2026-11-29 14:53:43 offset 33800 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 33800..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971445901 (0.43136%)   skipped by mod-3^J: 16369745267
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 40   time 183.14s   9.7 ns/check   2.401e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 18
+projection for [2^71, 2^72): 1.019e+19 checks x 77.2 ns/check/thread = 24925 thread-years
+this machine, wall clock: 3116 years  (2.401e+10 numbers/s)
+=== 2026-11-29 14:56:46 offset 34824 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 34824..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971450806 (0.43136%)   skipped by mod-3^J: 16369740362
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 37   time 188.16s   9.9 ns/check   2.337e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 19
+projection for [2^71, 2^72): 1.019e+19 checks x 79.3 ns/check/thread = 25608 thread-years
+this machine, wall clock: 3201 years  (2.337e+10 numbers/s)
+=== 2026-11-29 14:59:55 offset 35848 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 35848..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971450429 (0.43136%)   skipped by mod-3^J: 16369740739
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 37   time 187.39s   9.9 ns/check   2.347e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 18
+projection for [2^71, 2^72): 1.019e+19 checks x 79.0 ns/check/thread = 25503 thread-years
+this machine, wall clock: 3188 years  (2.347e+10 numbers/s)
+=== 2026-11-29 15:03:03 offset 36872 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 36872..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971450187 (0.43136%)   skipped by mod-3^J: 16369740981
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 40   time 180.93s   9.5 ns/check   2.431e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 27
+projection for [2^71, 2^72): 1.019e+19 checks x 76.3 ns/check/thread = 24625 thread-years
+this machine, wall clock: 3078 years  (2.431e+10 numbers/s)
+=== 2026-11-29 15:06:04 offset 37896 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 37896..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971446856 (0.43136%)   skipped by mod-3^J: 16369744312
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 36   time 199.40s   10.5 ns/check   2.206e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 12
+projection for [2^71, 2^72): 1.019e+19 checks x 84.1 ns/check/thread = 27139 thread-years
+this machine, wall clock: 3392 years  (2.206e+10 numbers/s)
+=== 2026-11-29 15:09:24 offset 38920 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 38920..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971450652 (0.43136%)   skipped by mod-3^J: 16369740516
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 39   time 202.19s   10.7 ns/check   2.175e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 20
+projection for [2^71, 2^72): 1.019e+19 checks x 85.3 ns/check/thread = 27517 thread-years
+this machine, wall clock: 3440 years  (2.175e+10 numbers/s)
+=== 2026-11-29 15:12:46 offset 39944 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 39944..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971449076 (0.43136%)   skipped by mod-3^J: 16369742092
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 40   time 199.16s   10.5 ns/check   2.208e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 20
+projection for [2^71, 2^72): 1.019e+19 checks x 84.0 ns/check/thread = 27106 thread-years
+this machine, wall clock: 3388 years  (2.208e+10 numbers/s)
+=== 2026-11-29 15:16:06 offset 40968 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 40968..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971449751 (0.43136%)   skipped by mod-3^J: 16369741417
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 40   time 210.29s   11.1 ns/check   2.091e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 18
+projection for [2^71, 2^72): 1.019e+19 checks x 88.7 ns/check/thread = 28621 thread-years
+this machine, wall clock: 3578 years  (2.091e+10 numbers/s)
+=== 2026-11-29 15:19:37 offset 41992 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 41992..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971447146 (0.43136%)   skipped by mod-3^J: 16369744022
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 39   time 203.69s   10.7 ns/check   2.159e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 18
+projection for [2^71, 2^72): 1.019e+19 checks x 85.9 ns/check/thread = 27723 thread-years
+this machine, wall clock: 3465 years  (2.159e+10 numbers/s)
+=== 2026-11-29 15:23:01 offset 43016 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 43016..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971447894 (0.43136%)   skipped by mod-3^J: 16369743274
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 37   time 196.05s   10.3 ns/check   2.243e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 16
+projection for [2^71, 2^72): 1.019e+19 checks x 82.7 ns/check/thread = 26683 thread-years
+this machine, wall clock: 3335 years  (2.243e+10 numbers/s)
+=== 2026-11-29 15:26:17 offset 44040 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 44040..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971447570 (0.43136%)   skipped by mod-3^J: 16369743598
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 36   time 191.48s   10.1 ns/check   2.297e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 19
+projection for [2^71, 2^72): 1.019e+19 checks x 80.7 ns/check/thread = 26060 thread-years
+this machine, wall clock: 3257 years  (2.297e+10 numbers/s)
+=== 2026-11-29 15:29:29 offset 45064 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 45064..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971447066 (0.43136%)   skipped by mod-3^J: 16369744102
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 38   time 199.32s   10.5 ns/check   2.207e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 16
+projection for [2^71, 2^72): 1.019e+19 checks x 84.1 ns/check/thread = 27127 thread-years
+this machine, wall clock: 3391 years  (2.207e+10 numbers/s)
+=== 2026-11-29 15:32:49 offset 46088 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 46088..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971448004 (0.43136%)   skipped by mod-3^J: 16369743164
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 42   time 185.27s   9.8 ns/check   2.374e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 22
+projection for [2^71, 2^72): 1.019e+19 checks x 78.1 ns/check/thread = 25215 thread-years
+this machine, wall clock: 3152 years  (2.374e+10 numbers/s)
+=== 2026-11-29 15:35:54 offset 47112 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 47112..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971449488 (0.43136%)   skipped by mod-3^J: 16369741680
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 38   time 190.35s   10.0 ns/check   2.310e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 14
+projection for [2^71, 2^72): 1.019e+19 checks x 80.3 ns/check/thread = 25907 thread-years
+this machine, wall clock: 3238 years  (2.310e+10 numbers/s)
+=== 2026-11-29 15:39:05 offset 48136 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 48136..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971451399 (0.43136%)   skipped by mod-3^J: 16369739769
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 39   time 259.08s   13.7 ns/check   1.698e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 15
+projection for [2^71, 2^72): 1.019e+19 checks x 109.2 ns/check/thread = 35260 thread-years
+this machine, wall clock: 4408 years  (1.698e+10 numbers/s)
+=== 2026-11-29 15:43:25 offset 49160 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 49160..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+=== 2026-11-29 15:47:33 offset 49160 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 49160..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971445330 (0.43136%)   skipped by mod-3^J: 16369745838
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 40   time 410.94s   21.7 ns/check   1.070e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 15
+projection for [2^71, 2^72): 1.019e+19 checks x 173.3 ns/check/thread = 55928 thread-years
+this machine, wall clock: 6991 years  (1.070e+10 numbers/s)
+=== 2026-11-29 15:54:24 offset 50184 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 50184..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971450433 (0.43136%)   skipped by mod-3^J: 16369740735
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 37   time 325.29s   17.1 ns/check   1.352e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 17
+projection for [2^71, 2^72): 1.019e+19 checks x 137.2 ns/check/thread = 44272 thread-years
+this machine, wall clock: 5534 years  (1.352e+10 numbers/s)
+=== 2026-11-29 15:59:50 offset 51208 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 51208..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971448873 (0.43136%)   skipped by mod-3^J: 16369742295
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 39   time 180.86s   9.5 ns/check   2.432e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 18
+projection for [2^71, 2^72): 1.019e+19 checks x 76.3 ns/check/thread = 24615 thread-years
+this machine, wall clock: 3077 years  (2.432e+10 numbers/s)
+=== 2026-11-29 16:02:51 offset 52232 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 52232..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971451234 (0.43136%)   skipped by mod-3^J: 16369739934
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 40   time 175.12s   9.2 ns/check   2.512e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 20
+projection for [2^71, 2^72): 1.019e+19 checks x 73.8 ns/check/thread = 23833 thread-years
+this machine, wall clock: 2979 years  (2.512e+10 numbers/s)
+=== 2026-11-29 16:05:46 offset 53256 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 53256..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971447716 (0.43136%)   skipped by mod-3^J: 16369743452
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 41   time 181.51s   9.6 ns/check   2.423e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 19
+projection for [2^71, 2^72): 1.019e+19 checks x 76.5 ns/check/thread = 24703 thread-years
+this machine, wall clock: 3088 years  (2.423e+10 numbers/s)
+=== 2026-11-29 16:08:48 offset 54280 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 54280..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971450315 (0.43136%)   skipped by mod-3^J: 16369740853
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 36   time 182.65s   9.6 ns/check   2.408e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 13
+projection for [2^71, 2^72): 1.019e+19 checks x 77.0 ns/check/thread = 24858 thread-years
+this machine, wall clock: 3107 years  (2.408e+10 numbers/s)
+=== 2026-11-29 16:11:51 offset 55304 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 55304..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971446979 (0.43136%)   skipped by mod-3^J: 16369744189
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 37   time 231.24s   12.2 ns/check   1.902e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 20
+projection for [2^71, 2^72): 1.019e+19 checks x 97.5 ns/check/thread = 31472 thread-years
+this machine, wall clock: 3934 years  (1.902e+10 numbers/s)
+=== 2026-11-29 16:15:43 offset 56328 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 56328..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971450879 (0.43136%)   skipped by mod-3^J: 16369740289
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 39   time 305.51s   16.1 ns/check   1.440e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 16
+projection for [2^71, 2^72): 1.019e+19 checks x 128.8 ns/check/thread = 41580 thread-years
+this machine, wall clock: 5197 years  (1.440e+10 numbers/s)
+=== 2026-11-29 16:20:49 offset 57352 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 57352..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971449424 (0.43136%)   skipped by mod-3^J: 16369741744
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 39   time 302.43s   15.9 ns/check   1.454e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 19
+projection for [2^71, 2^72): 1.019e+19 checks x 127.5 ns/check/thread = 41160 thread-years
+this machine, wall clock: 5145 years  (1.454e+10 numbers/s)
+=== 2026-11-29 16:25:51 offset 58376 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 58376..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971447531 (0.43136%)   skipped by mod-3^J: 16369743637
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 40   time 301.78s   15.9 ns/check   1.457e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 21
+projection for [2^71, 2^72): 1.019e+19 checks x 127.3 ns/check/thread = 41072 thread-years
+this machine, wall clock: 5134 years  (1.457e+10 numbers/s)
+=== 2026-11-29 16:30:54 offset 59400 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 59400..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971447351 (0.43136%)   skipped by mod-3^J: 16369743817
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 37   time 301.35s   15.9 ns/check   1.459e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 11
+projection for [2^71, 2^72): 1.019e+19 checks x 127.1 ns/check/thread = 41014 thread-years
+this machine, wall clock: 5127 years  (1.459e+10 numbers/s)
+=== 2026-11-29 16:35:55 offset 60424 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 60424..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971448015 (0.43136%)   skipped by mod-3^J: 16369743153
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 39   time 299.53s   15.8 ns/check   1.468e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 13
+projection for [2^71, 2^72): 1.019e+19 checks x 126.3 ns/check/thread = 40766 thread-years
+this machine, wall clock: 5096 years  (1.468e+10 numbers/s)
+=== 2026-11-29 16:40:55 offset 61448 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 61448..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971447262 (0.43136%)   skipped by mod-3^J: 16369743906
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 38   time 300.52s   15.8 ns/check   1.463e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 12
+projection for [2^71, 2^72): 1.019e+19 checks x 126.7 ns/check/thread = 40900 thread-years
+this machine, wall clock: 5113 years  (1.463e+10 numbers/s)
+=== 2026-11-29 16:45:56 offset 62472 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 62472..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971447716 (0.43136%)   skipped by mod-3^J: 16369743452
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 40   time 299.26s   15.8 ns/check   1.470e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 22
+projection for [2^71, 2^72): 1.019e+19 checks x 126.2 ns/check/thread = 40729 thread-years
+this machine, wall clock: 5091 years  (1.470e+10 numbers/s)
+=== 2026-11-29 16:50:55 offset 63496 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 63496..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971452161 (0.43136%)   skipped by mod-3^J: 16369739007
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 38   time 245.02s   12.9 ns/check   1.795e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 18
+projection for [2^71, 2^72): 1.019e+19 checks x 103.3 ns/check/thread = 33347 thread-years
+this machine, wall clock: 4168 years  (1.795e+10 numbers/s)
+=== 2026-11-29 16:55:01 offset 64520 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 64520..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971446105 (0.43136%)   skipped by mod-3^J: 16369745063
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 37   time 191.62s   10.1 ns/check   2.295e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 21
+projection for [2^71, 2^72): 1.019e+19 checks x 80.8 ns/check/thread = 26079 thread-years
+this machine, wall clock: 3260 years  (2.295e+10 numbers/s)
+=== 2026-11-29 16:58:13 offset 65544 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 65544..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971448211 (0.43136%)   skipped by mod-3^J: 16369742957
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 36   time 168.28s   8.9 ns/check   2.614e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 19
+projection for [2^71, 2^72): 1.019e+19 checks x 71.0 ns/check/thread = 22902 thread-years
+this machine, wall clock: 2863 years  (2.614e+10 numbers/s)
+=== 2026-11-29 17:01:01 offset 66568 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 66568..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971448773 (0.43136%)   skipped by mod-3^J: 16369742395
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 37   time 167.97s   8.9 ns/check   2.618e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 16
+projection for [2^71, 2^72): 1.019e+19 checks x 70.8 ns/check/thread = 22860 thread-years
+this machine, wall clock: 2858 years  (2.618e+10 numbers/s)
+=== 2026-11-29 17:03:50 offset 67592 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 67592..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+numbers covered: 4.3980e+12   explicit checks: 18971452386 (0.43136%)   skipped by mod-3^J: 16369738782
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 39   time 167.76s   8.8 ns/check   2.622e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 81363536575200320280711741868826680 (116 bits, n=2361183270970912041471)   exact re-runs 13
+projection for [2^71, 2^72): 1.019e+19 checks x 70.7 ns/check/thread = 22832 thread-years
+this machine, wall clock: 2854 years  (2.622e+10 numbers/s)
+=== 2026-11-29 17:06:38 offset 68616 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 68616..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183270970912041471)
+RECORD peak  82646006007007878491503843033744024 (116 bits, 35001940590256.27x n^1)  n=2361183540492454854175  (glide 786 steps)
+numbers covered: 4.3980e+12   explicit checks: 18971448710 (0.43136%)   skipped by mod-3^J: 16369742458
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 39   time 167.68s   8.8 ns/check   2.623e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 82646006007007878491503843033744024 (116 bits, n=2361183540492454854175)   exact re-runs 18
+projection for [2^71, 2^72): 1.019e+19 checks x 70.7 ns/check/thread = 22821 thread-years
+this machine, wall clock: 2853 years  (2.623e+10 numbers/s)
+=== 2026-11-29 17:09:26 offset 69640 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 69640..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183540492454854175)
+numbers covered: 4.3980e+12   explicit checks: 18971450420 (0.43136%)   skipped by mod-3^J: 16369740748
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 39   time 167.67s   8.8 ns/check   2.623e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 82646006007007878491503843033744024 (116 bits, n=2361183540492454854175)   exact re-runs 14
+projection for [2^71, 2^72): 1.019e+19 checks x 70.7 ns/check/thread = 22819 thread-years
+this machine, wall clock: 2852 years  (2.623e+10 numbers/s)
+=== 2026-11-29 17:12:14 offset 70664 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 70664..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183540492454854175)
+numbers covered: 4.3980e+12   explicit checks: 18971447274 (0.43136%)   skipped by mod-3^J: 16369743894
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 40   time 167.48s   8.8 ns/check   2.626e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 82646006007007878491503843033744024 (116 bits, n=2361183540492454854175)   exact re-runs 21
+projection for [2^71, 2^72): 1.019e+19 checks x 70.6 ns/check/thread = 22793 thread-years
+this machine, wall clock: 2849 years  (2.626e+10 numbers/s)
+=== 2026-11-29 17:15:02 offset 71688 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 71688..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183540492454854175)
+numbers covered: 4.3980e+12   explicit checks: 18971449201 (0.43136%)   skipped by mod-3^J: 16369741967
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 37   time 167.71s   8.8 ns/check   2.622e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 82646006007007878491503843033744024 (116 bits, n=2361183540492454854175)   exact re-runs 17
+projection for [2^71, 2^72): 1.019e+19 checks x 70.7 ns/check/thread = 22825 thread-years
+this machine, wall clock: 2853 years  (2.622e+10 numbers/s)
+=== 2026-11-29 17:17:50 offset 72712 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 72712..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183540492454854175)
+numbers covered: 4.3980e+12   explicit checks: 18971450172 (0.43136%)   skipped by mod-3^J: 16369740996
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 38   time 167.29s   8.8 ns/check   2.629e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 82646006007007878491503843033744024 (116 bits, n=2361183540492454854175)   exact re-runs 16
+projection for [2^71, 2^72): 1.019e+19 checks x 70.5 ns/check/thread = 22768 thread-years
+this machine, wall clock: 2846 years  (2.629e+10 numbers/s)
+=== 2026-11-29 17:20:37 offset 73736 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 73736..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183540492454854175)
+numbers covered: 4.3980e+12   explicit checks: 18971447976 (0.43136%)   skipped by mod-3^J: 16369743192
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 36   time 169.43s   8.9 ns/check   2.596e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 82646006007007878491503843033744024 (116 bits, n=2361183540492454854175)   exact re-runs 19
+projection for [2^71, 2^72): 1.019e+19 checks x 71.4 ns/check/thread = 23059 thread-years
+this machine, wall clock: 2882 years  (2.596e+10 numbers/s)
+=== 2026-11-29 17:23:27 offset 74760 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 74760..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 116 bits (n=2361183540492454854175)
+RECORD peak  247938020561009976105410784935013940 (118 bits, 105005821770768.84x n^1)  n=2361183564681459785499  (glide 812 steps)
+numbers covered: 4.3980e+12   explicit checks: 18971446821 (0.43136%)   skipped by mod-3^J: 16369744347
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 43   time 183.52s   9.7 ns/check   2.397e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 247938020561009976105410784935013940 (118 bits, n=2361183564681459785499)   exact re-runs 20
+projection for [2^71, 2^72): 1.019e+19 checks x 77.4 ns/check/thread = 24977 thread-years
+this machine, wall clock: 3122 years  (2.397e+10 numbers/s)
+=== 2026-11-29 17:26:31 offset 75784 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 75784..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 118 bits (n=2361183564681459785499)
+numbers covered: 4.3980e+12   explicit checks: 18971448860 (0.43136%)   skipped by mod-3^J: 16369742308
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 35   time 174.07s   9.2 ns/check   2.527e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 247938020561009976105410784935013940 (118 bits, n=2361183564681459785499)   exact re-runs 12
+projection for [2^71, 2^72): 1.019e+19 checks x 73.4 ns/check/thread = 23690 thread-years
+this machine, wall clock: 2961 years  (2.527e+10 numbers/s)
+=== 2026-11-29 17:29:25 offset 76808 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 76808..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 118 bits (n=2361183564681459785499)
+numbers covered: 4.3980e+12   explicit checks: 18971447330 (0.43136%)   skipped by mod-3^J: 16369743838
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 38   time 182.25s   9.6 ns/check   2.413e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 247938020561009976105410784935013940 (118 bits, n=2361183564681459785499)   exact re-runs 13
+projection for [2^71, 2^72): 1.019e+19 checks x 76.9 ns/check/thread = 24804 thread-years
+this machine, wall clock: 3100 years  (2.413e+10 numbers/s)
+=== 2026-11-29 17:32:28 offset 77832 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 77832..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 118 bits (n=2361183564681459785499)
+numbers covered: 4.3980e+12   explicit checks: 18971447513 (0.43136%)   skipped by mod-3^J: 16369743655
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 38   time 191.83s   10.1 ns/check   2.293e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 247938020561009976105410784935013940 (118 bits, n=2361183564681459785499)   exact re-runs 9
+projection for [2^71, 2^72): 1.019e+19 checks x 80.9 ns/check/thread = 26109 thread-years
+this machine, wall clock: 3264 years  (2.293e+10 numbers/s)
+=== 2026-11-29 17:35:40 offset 78856 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 78856..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 118 bits (n=2361183564681459785499)
+numbers covered: 4.3980e+12   explicit checks: 18971449948 (0.43136%)   skipped by mod-3^J: 16369741220
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 36   time 173.64s   9.2 ns/check   2.533e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 247938020561009976105410784935013940 (118 bits, n=2361183564681459785499)   exact re-runs 10
+projection for [2^71, 2^72): 1.019e+19 checks x 73.2 ns/check/thread = 23633 thread-years
+this machine, wall clock: 2954 years  (2.533e+10 numbers/s)
+=== 2026-11-29 17:38:34 offset 79880 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 79880..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 118 bits (n=2361183564681459785499)
+numbers covered: 4.3980e+12   explicit checks: 18971448697 (0.43136%)   skipped by mod-3^J: 16369742471
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 38   time 181.86s   9.6 ns/check   2.418e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 247938020561009976105410784935013940 (118 bits, n=2361183564681459785499)   exact re-runs 9
+projection for [2^71, 2^72): 1.019e+19 checks x 76.7 ns/check/thread = 24750 thread-years
+this machine, wall clock: 3094 years  (2.418e+10 numbers/s)
+=== 2026-11-29 17:41:36 offset 80904 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 80904..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 118 bits (n=2361183564681459785499)
+numbers covered: 4.3980e+12   explicit checks: 18971449271 (0.43136%)   skipped by mod-3^J: 16369741897
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 38   time 181.62s   9.6 ns/check   2.422e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 247938020561009976105410784935013940 (118 bits, n=2361183564681459785499)   exact re-runs 9
+projection for [2^71, 2^72): 1.019e+19 checks x 76.6 ns/check/thread = 24719 thread-years
+this machine, wall clock: 3090 years  (2.422e+10 numbers/s)
+=== 2026-11-29 17:44:38 offset 81928 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 81928..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 118 bits (n=2361183564681459785499)
+numbers covered: 4.3980e+12   explicit checks: 18971447496 (0.43136%)   skipped by mod-3^J: 16369743672
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 41   time 178.18s   9.4 ns/check   2.468e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 247938020561009976105410784935013940 (118 bits, n=2361183564681459785499)   exact re-runs 6
+projection for [2^71, 2^72): 1.019e+19 checks x 75.1 ns/check/thread = 24251 thread-years
+this machine, wall clock: 3031 years  (2.468e+10 numbers/s)
+=== 2026-11-29 17:47:37 offset 82952 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 82952..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 118 bits (n=2361183564681459785499)
+numbers covered: 4.3980e+12   explicit checks: 18971449570 (0.43136%)   skipped by mod-3^J: 16369741598
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 43   time 182.57s   9.6 ns/check   2.409e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 247938020561009976105410784935013940 (118 bits, n=2361183564681459785499)   exact re-runs 13
+projection for [2^71, 2^72): 1.019e+19 checks x 77.0 ns/check/thread = 24848 thread-years
+this machine, wall clock: 3106 years  (2.409e+10 numbers/s)
+=== 2026-11-29 17:50:40 offset 83976 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 83976..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 118 bits (n=2361183564681459785499)
+numbers covered: 4.3980e+12   explicit checks: 18971448981 (0.43136%)   skipped by mod-3^J: 16369742187
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 39   time 181.93s   9.6 ns/check   2.417e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 247938020561009976105410784935013940 (118 bits, n=2361183564681459785499)   exact re-runs 10
+projection for [2^71, 2^72): 1.019e+19 checks x 76.7 ns/check/thread = 24761 thread-years
+this machine, wall clock: 3095 years  (2.417e+10 numbers/s)
+=== 2026-11-29 17:53:42 offset 85000 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 85000..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 118 bits (n=2361183564681459785499)
+numbers covered: 4.3980e+12   explicit checks: 18971452520 (0.43136%)   skipped by mod-3^J: 16369738648
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 40   time 185.30s   9.8 ns/check   2.373e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 247938020561009976105410784935013940 (118 bits, n=2361183564681459785499)   exact re-runs 9
+projection for [2^71, 2^72): 1.019e+19 checks x 78.1 ns/check/thread = 25219 thread-years
+this machine, wall clock: 3152 years  (2.373e+10 numbers/s)
+=== 2026-11-29 17:56:48 offset 86024 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 86024..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 118 bits (n=2361183564681459785499)
+numbers covered: 4.3980e+12   explicit checks: 18971446466 (0.43136%)   skipped by mod-3^J: 16369744702
+unresolved: cap 0  overflow 0   verify failures 0
+avg jumps 1.897  max jumps 40   time 176.59s   9.3 ns/check   2.490e+10 numbers/s
+records: glide 1169 steps (n=2361183307605993216159)   peak 247938020561009976105410784935013940 (118 bits, n=2361183564681459785499)   exact re-runs 9
+projection for [2^71, 2^72): 1.019e+19 checks x 74.5 ns/check/thread = 24034 thread-years
+this machine, wall clock: 3004 years  (2.490e+10 numbers/s)
+=== 2026-11-29 17:59:45 offset 87048 ===
+E=71 K=32 survivors/block=34512882  sieve3 mod 6561  blocks 87048..+1024  threads=8
+records so far: glide 1169 (n=2361183307605993216159)  peak 118 bits (n=2361183564681459785499)

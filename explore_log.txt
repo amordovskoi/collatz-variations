@@ -1,0 +1,76 @@
+explore: E=71, roots (depth 32 survivors) 34512882, beam 100000, cap/root 16, threads 8
+EXPLORE RECORD glide 941 steps  n=3588920423561714006175  (peak 521820442730224326247530754654420, 109 bits)
+EXPLORE RECORD peak  15975293722652291558926798545020035432 (124 bits = n^2 x 2^-20)  n=3815684465979994222439  (glide 771 steps)
+round 1: beam 100000  sigma 1.00  roots 147763  leaves 100000  mean glide 396  best glide 941  best peak 124 bits  2.9s  *new record*
+EXPLORE RECORD glide 1084 steps  n=2509311819649846191551  (peak 433316244806332788393232778261608, 109 bits)
+round 2: beam 150000  sigma 0.80  roots 226155  leaves 150000  mean glide 392  best glide 1084  best peak 124 bits  3.8s  *new record*
+round 3: beam 225000  sigma 0.64  roots 336318  leaves 225000  mean glide 390  best glide 1084  best peak 124 bits  5.3s
+round 4: beam 225000  sigma 0.83  roots 333447  leaves 225000  mean glide 390  best glide 1084  best peak 124 bits  5.1s
+round 5: beam 225000  sigma 1.08  roots 350113  leaves 225000  mean glide 391  best glide 1084  best peak 124 bits  5.0s
+round 6: beam 225000  sigma 1.41  roots 334916  leaves 225000  mean glide 391  best glide 1084  best peak 124 bits  5.9s
+round 7: beam 225000  sigma 1.83  roots 345348  leaves 225000  mean glide 391  best glide 1084  best peak 124 bits  6.0s
+round 8: beam 225000  sigma 2.38  roots 331377  leaves 225000  mean glide 391  best glide 1084  best peak 124 bits  5.9s
+round 9: beam 225000  sigma 3.09  roots 359823  leaves 225000  mean glide 387  best glide 1084  best peak 124 bits  5.9s
+round 10: beam 225000  sigma 4.00  roots 350883  leaves 225000  mean glide 380  best glide 1003  best peak 124 bits  5.5s
+round 11: beam 225000  sigma 4.00  roots 339530  leaves 225000  mean glide 380  best glide 1084  best peak 124 bits  5.3s
+round 12: beam 225000  sigma 4.00  roots 330766  leaves 225000  mean glide 380  best glide 1084  best peak 124 bits  4.4s
+round 13: beam 225000  sigma 4.00  roots 331589  leaves 225000  mean glide 380  best glide 1024  best peak 124 bits  5.6s
+round 14: beam 225000  sigma 4.00  roots 337086  leaves 225000  mean glide 380  best glide 1024  best peak 124 bits  5.1s
+EXPLORE RECORD peak  990191255235119991838109901276121999156 (130 bits = n^2 x 2^-14)  n=4614053444113722108959  (glide 861 steps)
+round 15: beam 225000  sigma 4.00  roots 344868  leaves 225000  mean glide 381  best glide 1003  best peak 130 bits  5.1s  *new record*
+round 16: beam 337500  sigma 3.20  roots 489983  leaves 337500  mean glide 383  best glide 1084  best peak 124 bits  6.7s
+round 17: beam 337500  sigma 4.00  roots 503445  leaves 337500  mean glide 377  best glide 1084  best peak 130 bits  7.9s
+round 18: beam 337500  sigma 4.00  roots 504244  leaves 337500  mean glide 378  best glide 1084  best peak 127 bits  7.1s
+round 19: beam 337500  sigma 4.00  roots 506826  leaves 337500  mean glide 378  best glide 1084  best peak 124 bits  7.2s
+round 20: beam 337500  sigma 4.00  roots 502413  leaves 337500  mean glide 378  best glide 1084  best peak 130 bits  8.5s
+round 21: beam 337500  sigma 4.00  roots 509447  leaves 337500  mean glide 379  best glide 1024  best peak 130 bits  8.3s
+round 22: beam 337500  sigma 4.00  roots 503849  leaves 337500  mean glide 378  best glide 1084  best peak 126 bits  8.1s
+round 23: beam 337500  sigma 4.00  roots 515594  leaves 337500  mean glide 379  best glide 1024  best peak 130 bits  7.4s
+round 24: beam 337500  sigma 4.00  roots 514406  leaves 337500  mean glide 379  best glide 1084  best peak 124 bits  8.1s
+round 25: beam 337500  sigma 4.00  roots 518674  leaves 337500  mean glide 379  best glide 1024  best peak 124 bits  8.2s
+round 26: beam 337500  sigma 4.00  roots 517117  leaves 337500  mean glide 379  best glide 1068  best peak 127 bits  8.5s
+round 27: beam 337500  sigma 4.00  roots 499570  leaves 337500  mean glide 380  best glide 1084  best peak 127 bits  7.3s
+round 28: beam 337500  sigma 4.00  roots 516450  leaves 337500  mean glide 380  best glide 1084  best peak 130 bits  8.1s
+round 29: beam 337500  sigma 4.00  roots 497604  leaves 337500  mean glide 380  best glide 1024  best peak 125 bits  7.4s
+round 30: beam 337500  sigma 4.00  roots 508119  leaves 337500  mean glide 379  best glide 1068  best peak 124 bits  7.1s
+round 31: beam 337500  sigma 4.00  roots 504550  leaves 337500  mean glide 380  best glide 1014  best peak 124 bits  7.6s
+round 32: beam 337500  sigma 4.00  roots 530276  leaves 337500  mean glide 380  best glide 1084  best peak 124 bits  8.4s
+round 33: beam 337500  sigma 4.00  roots 512806  leaves 337500  mean glide 380  best glide 1014  best peak 130 bits  8.7s
+round 34: beam 337500  sigma 4.00  roots 515535  leaves 337500  mean glide 380  best glide 1084  best peak 124 bits  8.4s
+explore: E=71, roots (depth 32 survivors) 34512882, beam 100000, cap/root 16, threads 8
+EXPLORE RECORD glide 985 steps  n=2460378075898222967807  (peak 5238460952920130994902237245468468, 113 bits)
+EXPLORE RECORD peak  15975293722652291558926798545020035432 (124 bits = n^2 x 2^-20)  n=2543789643986662814959  (glide 773 steps)
+round 1: beam 100000  sigma 1.00  roots 160029  leaves 100000 (new 100000, seen 0)  mean glide 393  best glide 985  best peak 124 bits  seen-set 100000  5.3s  *new record*
+EXPLORE RECORD peak  37447816712589219125131873000499327272 (125 bits = n^2 x 2^-19)  n=3439099856325963415551  (glide 763 steps)
+round 2: beam 150000  sigma 0.80  roots 225387  leaves 150000 (new 73962, seen 76038)  mean glide 391  best glide 941  best peak 125 bits  seen-set 173962  5.8s  *new record*
+EXPLORE RECORD glide 1084 steps  n=2509311819649846191551  (peak 433316244806332788393232778261608, 109 bits)
+round 3: beam 225000  sigma 0.64  roots 326756  leaves 225000 (new 106876, seen 118124)  mean glide 387  best glide 1084  best peak 124 bits  seen-set 280838  9.5s  *new record*
+round 4: beam 337500  sigma 0.51  roots 509353  leaves 337500 (new 153005, seen 184495)  mean glide 385  best glide 1084  best peak 124 bits  seen-set 433843  15.8s
+round 5: beam 337500  sigma 0.67  roots 494450  leaves 337500 (new 86038, seen 251462)  mean glide 385  best glide 1084  best peak 124 bits  seen-set 519881  14.8s
+round 6: beam 337500  sigma 0.87  roots 490036  leaves 337500 (new 75074, seen 262426)  mean glide 385  best glide 1084  best peak 124 bits  seen-set 594955  15.1s
+round 7: beam 337500  sigma 1.12  roots 507363  leaves 337500 (new 69700, seen 267800)  mean glide 386  best glide 1084  best peak 124 bits  seen-set 664655  14.9s
+round 8: beam 337500  sigma 1.46  roots 519393  leaves 337500 (new 67492, seen 270008)  mean glide 386  best glide 1084  best peak 124 bits  seen-set 732147  15.1s
+round 9: beam 337500  sigma 1.90  roots 495700  leaves 337500 (new 68217, seen 269283)  mean glide 386  best glide 1084  best peak 125 bits  seen-set 800364  8.2s
+EXPLORE RECORD peak  140369005499509412607517799605198217800 (127 bits = n^2 x 2^-17)  n=2832035663587429623231  (glide 644 steps)
+round 10: beam 337500  sigma 2.47  roots 511201  leaves 337500 (new 74738, seen 262762)  mean glide 385  best glide 1084  best peak 127 bits  seen-set 875102  7.3s  *new record*
+EXPLORE note: peak 990191255235119991838109901276121999156 (130 bits) from n=3076035629409148072639 is on the path of 810149301572779739295 < 2^71 (already verified), not counted
+round 11: beam 506250  sigma 1.98  roots 764297  leaves 506250 (new 137763, seen 368487)  mean glide 383  best glide 1084  best peak 130 bits  seen-set 1012865  13.6s
+round 12: beam 506250  sigma 2.57  roots 761523  leaves 506250 (new 140899, seen 365351)  mean glide 382  best glide 1084  best peak 130 bits  seen-set 1153764  13.8s
+round 13: beam 506250  sigma 3.34  roots 770464  leaves 506250 (new 191249, seen 315001)  mean glide 379  best glide 1084  best peak 124 bits  seen-set 1345013  13.5s
+round 14: beam 506250  sigma 4.00  roots 783363  leaves 506250 (new 241091, seen 265159)  mean glide 374  best glide 1084  best peak 130 bits  seen-set 1586104  12.9s
+round 15: beam 506250  sigma 4.00  roots 753683  leaves 506250 (new 234103, seen 272147)  mean glide 374  best glide 1084  best peak 125 bits  seen-set 1820207  13.3s
+round 16: beam 506250  sigma 4.00  roots 763889  leaves 506250 (new 225106, seen 281144)  mean glide 375  best glide 1084  best peak 127 bits  seen-set 2045313  13.6s
+round 17: beam 506250  sigma 4.00  roots 775020  leaves 506250 (new 216655, seen 289595)  mean glide 375  best glide 1084  best peak 130 bits  seen-set 2261968  14.0s
+round 18: beam 506250  sigma 4.00  roots 758540  leaves 506250 (new 207031, seen 299219)  mean glide 375  best glide 1084  best peak 127 bits  seen-set 2468999  13.6s
+round 19: beam 506250  sigma 4.00  roots 765295  leaves 506250 (new 200560, seen 305690)  mean glide 375  best glide 1084  best peak 130 bits  seen-set 2669559  13.4s
+round 20: beam 506250  sigma 4.00  roots 765721  leaves 506250 (new 195563, seen 310687)  mean glide 375  best glide 1084  best peak 130 bits  seen-set 2865122  12.9s
+round 21: beam 506250  sigma 4.00  roots 758033  leaves 506250 (new 188118, seen 318132)  mean glide 375  best glide 1084  best peak 125 bits  seen-set 3053240  13.0s
+round 22: beam 506250  sigma 4.00  roots 766946  leaves 506250 (new 180998, seen 325252)  mean glide 376  best glide 1084  best peak 130 bits  seen-set 3234238  13.5s
+round 23: beam 506250  sigma 4.00  roots 774175  leaves 506250 (new 177824, seen 328426)  mean glide 375  best glide 1084  best peak 124 bits  seen-set 3412062  13.4s
+round 24: beam 506250  sigma 4.00  roots 760155  leaves 506250 (new 175213, seen 331037)  mean glide 376  best glide 1084  best peak 125 bits  seen-set 3587275  13.1s
+round 25: beam 506250  sigma 4.00  roots 762045  leaves 506250 (new 167557, seen 338693)  mean glide 376  best glide 1084  best peak 125 bits  seen-set 3754832  13.8s
+round 26: beam 506250  sigma 4.00  roots 749684  leaves 506250 (new 165793, seen 340457)  mean glide 376  best glide 1084  best peak 125 bits  seen-set 3920625  13.6s
+round 27: beam 506250  sigma 4.00  roots 768878  leaves 506250 (new 160982, seen 345268)  mean glide 376  best glide 1084  best peak 124 bits  seen-set 4081607  13.7s
+round 28: beam 506250  sigma 4.00  roots 753735  leaves 506250 (new 157165, seen 349085)  mean glide 376  best glide 1084  best peak 125 bits  seen-set 4238772  14.0s
+round 29: beam 506250  sigma 4.00  roots 750400  leaves 506250 (new 153215, seen 353035)  mean glide 376  best glide 1024  best peak 130 bits  seen-set 4391987  13.4s
+round 30: beam 506250  sigma 4.00  roots 776858  leaves 506250 (new 148207, seen 358043)  mean glide 376  best glide 1024  best peak 125 bits  seen-set 4540194  13.0s

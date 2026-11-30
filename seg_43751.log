@@ -1,0 +1,9 @@
+  k=45000: verified 322,346 from scratch  (104s, table 1,466,194)
+  k=47500: verified 347,229 from scratch  (323s, table 1,532,641)
+
+k = 43751..48200: 4,450 values, 397s
++1 steps: 4329/4449  (97.3%)   runs: 121
+distinct tracks (steps - k): 8
+most used tracks: +288,955 x1074, +299,729 x761, +272,830 x515, +278,959 x514, +296,754 x469, +282,539 x463, +277,346 x399, +271,460 x255
+switch sizes: -1612 x19, +1614 x19, +6130 x16, -6128 x15, +2976 x10, -2974 x9, +1371 x8, -1369 x7, +6417 x7, -6415 x6, +3581 x2, -3579 x1, +7800 x1
+run lengths: median 2, 90% 23, max 1052

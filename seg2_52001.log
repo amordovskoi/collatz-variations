@@ -1,0 +1,15 @@
+  k=52500: verified 375,623 from scratch  (54s, table 1,730,921)
+  k=55000: verified 396,996 from scratch  (343s, table 1,886,454)
+  k=57500: verified 416,580 from scratch  (661s, table 1,979,596)
+  k=60000: verified 432,271 from scratch  (1006s, table 1,996,533)
+  k=62500: verified 451,457 from scratch  (1360s, table 2,244,204)
+  k=65000: verified 467,466 from scratch  (1741s, table 2,201,198)
+  k=67500: verified 491,085 from scratch  (2149s, table 2,283,440)
+  k=70000: verified 504,465 from scratch  (2542s, table 2,226,694)
+
+k = 52001..70800: 18,800 values, 2661s
++1 steps: 18436/18799  (98.1%)   runs: 364
+distinct tracks (steps - k): 24
+most used tracks: +366,142 x1771, +372,271 x1668, +423,585 x1577, +434,465 x1340, +336,782 x1097, +349,451 x1093, +402,466 x1001, +341,996 x892, +388,957 x879, +405,374 x854
+switch sizes: -1038 x20, +1040 x19, +6882 x18, +4274 x17, -6880 x17, -4272 x16, +4517 x14, -4515 x13, +7063 x13, -7061 x12, -2253 x12, +2255 x12, +10881 x11, +3457 x10, +5171 x10, -10879 x10, -3455 x9, -5169 x9, +6916 x9, +4292 x8, -6914 x8, +6130 x7, -4290 x7, -6128 x6, +7456 x5, +5114 x5, -839 x5, +841 x5, +4928 x5, +2909 x5, +5931 x4, -7454 x4, -5112 x4, -4926 x4, +6590 x4, +10258 x4, -2907 x4, -5929 x3, -6588 x3, -10256 x3, +4416 x3, +5215 x2, -4414 x2, -5213 x1, +4936 x1
+run lengths: median 3, 90% 28, max 1646
